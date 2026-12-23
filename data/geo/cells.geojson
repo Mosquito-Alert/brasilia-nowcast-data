@@ -1,6 +1,7 @@
 {
 "type": "FeatureCollection",
-"name": "brasilia",
+"name": "cells",
+"xy_coordinate_resolution": 1e-05,
 "features": [
 { "type": "Feature", "properties": { "cell": "pfdf847d54ddb", "latitude": -16.2, "longitude": -47.9, "sea": false }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -47.85, -16.15 ], [ -47.9463, -16.15 ], [ -47.93768, -16.15145 ], [ -47.91946, -16.15363 ], [ -47.90115, -16.15494 ], [ -47.8828, -16.15537 ], [ -47.86445, -16.15494 ], [ -47.85, -16.15391 ], [ -47.85, -16.15 ] ] ] } },
 { "type": "Feature", "properties": { "cell": "p4b1d397a28e7", "latitude": -16.2, "longitude": -47.8, "sea": false }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -47.85, -16.15 ], [ -47.85, -16.15391 ], [ -47.84614, -16.15363 ], [ -47.82792, -16.15145 ], [ -47.8193, -16.15 ], [ -47.85, -16.15 ] ] ] } },
